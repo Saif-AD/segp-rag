@@ -1,0 +1,2 @@
+configuration,llm_model,n_queries,n_answerable,n_answered,well_formedness,refusal_accuracy,faithfulness,citation_precision,citation_recall,citation_density,uncited_sentence_rate,time_generation_s,time_per_query_generation_s
+no_retrieval,llama3.1:8b,165,152,129,0.0,0.8121,0.3672,0.0,0.0,0.0,1.0,848.59,5.143

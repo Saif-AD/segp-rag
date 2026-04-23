@@ -1,0 +1,2 @@
+configuration,llm_model,n_queries,n_answerable,n_answered,MRR,hit@1,well_formedness,refusal_accuracy,faithfulness,citation_precision,citation_recall,citation_density,uncited_sentence_rate,time_generation_s,time_per_query_generation_s,scope_contamination,scope_precision
+bm25_retrieval,llama3.1:8b,165,152,152,0.7725,0.6974,0.2909,0.9394,0.6807,0.6969,0.9323,0.7916,0.2964,2548.64,15.446,0.1562,0.4938

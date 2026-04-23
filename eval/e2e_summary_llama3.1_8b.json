@@ -1,0 +1,17 @@
+{
+  "model": "llama3.1:8b",
+  "k": 4,
+  "retrieval_k": 8,
+  "n_queries": 165,
+  "n_answerable": 152,
+  "n_answered": 152,
+  "MRR": 0.7406798245614035,
+  "hit@1": 0.625,
+  "scope_contamination": 0.0125,
+  "scope_precision": 0.9625,
+  "well_formedness": 0.6060606060606061,
+  "refusal_accuracy": 0.9212121212121213,
+  "faithfulness": 0.6543859649122807,
+  "citation_precision": 0.6299850003797373,
+  "citation_recall": 0.8695175438596491
+}

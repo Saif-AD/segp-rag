@@ -1,0 +1,17 @@
+{
+  "model": "gemma2:9b",
+  "k": 4,
+  "retrieval_k": 8,
+  "n_queries": 165,
+  "n_answerable": 152,
+  "n_answered": 151,
+  "MRR": 0.7406798245614035,
+  "hit@1": 0.625,
+  "scope_contamination": 0.0125,
+  "scope_precision": 0.9625,
+  "well_formedness": 0.4303030303030303,
+  "refusal_accuracy": 0.9151515151515152,
+  "faithfulness": 0.6313465783664459,
+  "citation_precision": 0.6990539262062441,
+  "citation_recall": 0.8311258278145696
+}

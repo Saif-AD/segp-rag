@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local runtime outputs not required for submission
+logs/
+*.log
+
+# Regenerated artefacts (rebuild with src/ingest_latex.py, src/chunk.py, src/embed_index.py)
+data/raw/handbook/
+data/processed/*.jsonl
+index/*.index
+index/*.jsonl
+
+# Sweep caches
+eval/sweep_results/index_cache/
+eval/sweep_results/archive_*/
+eval/sweep_results/deprecated/
+eval/sweep_results/pre_dedup_backup/

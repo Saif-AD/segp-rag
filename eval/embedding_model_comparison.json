@@ -1,0 +1,47 @@
+[
+  {
+    "model": "all-MiniLM-L6-v2",
+    "dimensions": 384,
+    "layers": 6,
+    "MRR": 0.7586,
+    "MAP": 0.726,
+    "NDCG@5": 0.8665,
+    "hit@1": 0.6645,
+    "hit@3": 0.8487,
+    "hit@5": 0.9145,
+    "P@5": 0.2842,
+    "R@5": 0.6055,
+    "scope_contamination": 0.295,
+    "scope_precision": 0.535
+  },
+  {
+    "model": "all-MiniLM-L12-v2",
+    "dimensions": 384,
+    "layers": 12,
+    "MRR": 0.8793,
+    "MAP": 0.8368,
+    "NDCG@5": 0.9081,
+    "hit@1": 0.8158,
+    "hit@3": 0.9408,
+    "hit@5": 0.9605,
+    "P@5": 0.2961,
+    "R@5": 0.6194,
+    "scope_contamination": 0.22,
+    "scope_precision": 0.6
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "dimensions": 768,
+    "layers": 12,
+    "MRR": 0.7964,
+    "MAP": 0.7573,
+    "NDCG@5": 0.8853,
+    "hit@1": 0.7171,
+    "hit@3": 0.8816,
+    "hit@5": 0.9276,
+    "P@5": 0.3092,
+    "R@5": 0.62,
+    "scope_contamination": 0.255,
+    "scope_precision": 0.51
+  }
+]
