@@ -8,5 +8,8 @@ sentence-transformers==3.0.1
 torch==2.3.1
 transformers==4.43.3
 
+# lexical-retrieval baseline (Chapter 8 §8.6/§8.7)
+rank_bm25==0.2.2
+
 # testing
 pytest>=7.4.0
